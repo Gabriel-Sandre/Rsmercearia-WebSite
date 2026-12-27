@@ -102,7 +102,7 @@ INSERT INTO `Users` (`id_user`, `fullname`, `email`, `tell`, `password`) VALUES
 (1000, 'f', 'f@gmail.com', '123', '$2y$10$E.SKCU3h84vJsCBa/Hj42eCZ7dT7V4x02nlYP1trNZZE4l1mvd07q'),
 (1001, 'a', 'a@gmail.com', '2123231', '$2y$10$Xx84ED4q3RHQpj0SQrcZfOgc4BSNaHoDVSGVS2xrtokN7TVQ1yWJK'),
 (1002, 'teste', 'teste@gmail.com', '12345678', '$2y$10$xSphIstHFtaKQEhkcQYypuq52qua99WhYde8E/DVZl71.lf01KaDy'),
-(1003, 'Jonathan M. Toledo', 'jonathan@gmail.com', '21 9921-2134', '$2y$10$WRulk6kfHMXfRvCqipD3CeMJl5WwGRjCT9rXLePNNaSaZU6o542X2'),
+(1003, 'Cliente Exemplo', 'cliente@example.com', '21 0000-0000', '$2y$10$xSphIstHFtaKQEhkcQYypuq52qua99WhYde8E/DVZl71.lf01KaDy'),
 (1004, 'h', 'h@gmail.com', 'h', '$2y$10$Dyd68GRTOXzYlnBacByVEu5YhXnuPAZD2lddhIL2z8uhYG4ldVfRW'),
 (1007, 'teste2', 'teste2@gmail.com', '32132122', '$2y$10$y63JCO3.h.TXxip.vRJWb.JBMANXNzWzNJh0IKoSu7zRS9GmbCale');
 
